@@ -13,7 +13,7 @@ public static void Framework.addcolor(CicadaColorType colorType, SetForGender ge
 ```cs
 public enum Framework.CicadaColorType
 {
-    main,
+	main,
 	secondary,
 	eyes,
 	pupils
